@@ -1,0 +1,558 @@
+YOUSIF
+Tue Dec 15 01:15:25 PM EET 2026
+fedora
+/home/YOUSIF/osproject
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p6  154G  131G   20G  87% /
+devtmpfs        4.0M     0  4.0M   0% /dev
+tmpfs            16G  264K   16G   1% /dev/shm
+efivarfs        128K   51K   73K  41% /sys/firmware/efi/efivars
+tmpfs           6.1G  2.7M  6.1G   1% /run
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs            16G  201M   16G   2% /tmp
+/dev/nvme0n1p6  154G  131G   20G  87% /home
+/dev/loop2      128K  128K     0 100% /var/lib/snapd/snap/bare/5
+/dev/loop5       64M   64M     0 100% /var/lib/snapd/snap/core20/3015
+/dev/loop0       44M   44M     0 100% /var/lib/snapd/snap/flyre/21
+/dev/loop7       45M   45M     0 100% /var/lib/snapd/snap/snapd/28254
+/dev/loop1       64M   64M     0 100% /var/lib/snapd/snap/core20/2922
+/dev/loop9       30M   30M     0 100% /var/lib/snapd/snap/tailscale/115
+/dev/loop8       92M   92M     0 100% /var/lib/snapd/snap/gtk-common-themes/1535
+/dev/loop10      34M   34M     0 100% /var/lib/snapd/snap/tailscale/169
+/dev/loop6       12M   12M     0 100% /var/lib/snapd/snap/query-ts/1
+/dev/loop3       67M   67M     0 100% /var/lib/snapd/snap/core24/2307
+/dev/loop11      33M   33M     0 100% /var/lib/snapd/snap/snapd/28332
+/dev/loop4       67M   67M     0 100% /var/lib/snapd/snap/core24/2322
+/dev/nvme0n1p5  2.0G  946M  882M  52% /boot
+/dev/nvme0n1p1  256M   84M  173M  33% /boot/efi
+tmpfs           3.1G  488K  3.1G   1% /run/user/1000
+/dev/nvme0n1p4  403G  337G   66G  84% /run/media/YOUSIF/SHARE-Y
+/dev/nvme0n1p3  397G  164G  233G  42% /run/media/YOUSIF/00EEC746EEC73328
+               total        used        free      shared  buff/cache   available
+Mem:            30Gi        17Gi       3.0Gi       639Mi        11Gi        13Gi
+Swap:           31Gi          0B        31Gi
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.0  44104 22764 ?        Ss   07:14   0:03 /usr/lib/systemd/systemd --switched-root --system --deserialize=57 rhgb
+root           2  0.0  0.0      0     0 ?        S    07:14   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    07:14   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-netns]
+root           9  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-quota_events_unbound]
+root          11  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/0:0H-kblockd]
+root          14  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-mm_percpu_wq]
+root          16  0.0  0.0      0     0 ?        S    07:14   0:00 [ksoftirqd/0]
+root          17  0.0  0.0      0     0 ?        I    07:14   0:09 [rcu_preempt]
+root          18  0.0  0.0      0     0 ?        S    07:14   0:00 [rcu_exp_par_gp_kthread_worker/0]
+root          19  0.0  0.0      0     0 ?        S    07:14   0:00 [rcu_exp_gp_kthread_worker]
+root          20  0.0  0.0      0     0 ?        S    07:14   0:01 [migration/0]
+root          21  0.0  0.0      0     0 ?        S    07:14   0:00 [kprobe-optimizer]
+root          22  0.0  0.0      0     0 ?        S    07:14   0:00 [idle_inject/0]
+root          23  0.0  0.0      0     0 ?        S    07:14   0:00 [cpuhp/0]
+root          24  0.0  0.0      0     0 ?        S    07:14   0:00 [cpuhp/1]
+root          25  0.0  0.0      0     0 ?        S    07:14   0:00 [idle_inject/1]
+root          26  0.0  0.0      0     0 ?        S    07:14   0:01 [migration/1]
+root          27  0.0  0.0      0     0 ?        S    07:14   0:00 [ksoftirqd/1]
+root          29  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/1:0H-kblockd]
+root          30  0.0  0.0      0     0 ?        S    07:14   0:00 [cpuhp/2]
+root          31  0.0  0.0      0     0 ?        S    07:14   0:00 [idle_inject/2]
+root          32  0.0  0.0      0     0 ?        S    07:14   0:01 [migration/2]
+root          33  0.0  0.0      0     0 ?        S    07:14   0:00 [ksoftirqd/2]
+root          35  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/2:0H-kblockd]
+root          36  0.0  0.0      0     0 ?        S    07:14   0:00 [cpuhp/3]
+root          37  0.0  0.0      0     0 ?        S    07:14   0:00 [idle_inject/3]
+root          38  0.0  0.0      0     0 ?        S    07:14   0:01 [migration/3]
+root          39  0.0  0.0      0     0 ?        S    07:14   0:00 [ksoftirqd/3]
+root          41  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/3:0H-kblockd]
+root          42  0.0  0.0      0     0 ?        S    07:14   0:00 [cpuhp/4]
+root          43  0.0  0.0      0     0 ?        S    07:14   0:00 [idle_inject/4]
+root          44  0.0  0.0      0     0 ?        S    07:14   0:01 [migration/4]
+root          45  0.0  0.0      0     0 ?        S    07:14   0:00 [ksoftirqd/4]
+root          47  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/4:0H-kblockd]
+root          48  0.0  0.0      0     0 ?        S    07:14   0:00 [cpuhp/5]
+root          49  0.0  0.0      0     0 ?        S    07:14   0:00 [idle_inject/5]
+root          50  0.0  0.0      0     0 ?        S    07:14   0:01 [migration/5]
+root          51  0.0  0.0      0     0 ?        S    07:14   0:00 [ksoftirqd/5]
+root          53  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/5:0H-kblockd]
+root          54  0.0  0.0      0     0 ?        S    07:14   0:00 [cpuhp/6]
+root          55  0.0  0.0      0     0 ?        S    07:14   0:00 [idle_inject/6]
+root          56  0.0  0.0      0     0 ?        S    07:14   0:01 [migration/6]
+root          57  0.0  0.0      0     0 ?        S    07:14   0:00 [ksoftirqd/6]
+root          59  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/6:0H-kblockd]
+root          60  0.0  0.0      0     0 ?        S    07:14   0:00 [cpuhp/7]
+root          61  0.0  0.0      0     0 ?        S    07:14   0:00 [idle_inject/7]
+root          62  0.0  0.0      0     0 ?        S    07:14   0:02 [migration/7]
+root          63  0.0  0.0      0     0 ?        S    07:14   0:00 [ksoftirqd/7]
+root          65  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/7:0H-kblockd]
+root          66  0.0  0.0      0     0 ?        S    07:14   0:00 [cpuhp/8]
+root          67  0.0  0.0      0     0 ?        S    07:14   0:00 [idle_inject/8]
+root          68  0.0  0.0      0     0 ?        S    07:14   0:00 [migration/8]
+root          69  0.0  0.0      0     0 ?        S    07:14   0:00 [ksoftirqd/8]
+root          71  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/8:0H-kblockd]
+root          72  0.0  0.0      0     0 ?        S    07:14   0:00 [cpuhp/9]
+root          73  0.0  0.0      0     0 ?        S    07:14   0:00 [idle_inject/9]
+root          74  0.0  0.0      0     0 ?        S    07:14   0:01 [migration/9]
+root          75  0.0  0.0      0     0 ?        S    07:14   0:00 [ksoftirqd/9]
+root          77  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/9:0H-kblockd]
+root          78  0.0  0.0      0     0 ?        S    07:14   0:00 [cpuhp/10]
+root          79  0.0  0.0      0     0 ?        S    07:14   0:00 [idle_inject/10]
+root          80  0.0  0.0      0     0 ?        S    07:14   0:00 [migration/10]
+root          81  0.0  0.0      0     0 ?        S    07:14   0:00 [ksoftirqd/10]
+root          83  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/10:0H-kblockd]
+root          84  0.0  0.0      0     0 ?        S    07:14   0:00 [cpuhp/11]
+root          85  0.0  0.0      0     0 ?        S    07:14   0:00 [idle_inject/11]
+root          86  0.0  0.0      0     0 ?        S    07:14   0:01 [migration/11]
+root          87  0.0  0.0      0     0 ?        S    07:14   0:00 [ksoftirqd/11]
+root          89  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/11:0H-kblockd]
+root          90  0.0  0.0      0     0 ?        S    07:14   0:00 [cpuhp/12]
+root          91  0.0  0.0      0     0 ?        S    07:14   0:00 [idle_inject/12]
+root          92  0.0  0.0      0     0 ?        S    07:14   0:00 [migration/12]
+root          93  0.0  0.0      0     0 ?        S    07:14   0:00 [ksoftirqd/12]
+root          95  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/12:0H-kblockd]
+root          96  0.0  0.0      0     0 ?        S    07:14   0:00 [cpuhp/13]
+root          97  0.0  0.0      0     0 ?        S    07:14   0:00 [idle_inject/13]
+root          98  0.0  0.0      0     0 ?        S    07:14   0:01 [migration/13]
+root          99  0.0  0.0      0     0 ?        S    07:14   0:00 [ksoftirqd/13]
+root         101  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/13:0H-kblockd]
+root         102  0.0  0.0      0     0 ?        S    07:14   0:00 [cpuhp/14]
+root         103  0.0  0.0      0     0 ?        S    07:14   0:00 [idle_inject/14]
+root         104  0.0  0.0      0     0 ?        S    07:14   0:00 [migration/14]
+root         105  0.0  0.0      0     0 ?        S    07:14   0:00 [ksoftirqd/14]
+root         107  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/14:0H-kblockd]
+root         108  0.0  0.0      0     0 ?        S    07:14   0:00 [cpuhp/15]
+root         109  0.0  0.0      0     0 ?        S    07:14   0:00 [idle_inject/15]
+root         110  0.0  0.0      0     0 ?        S    07:14   0:01 [migration/15]
+root         111  0.0  0.0      0     0 ?        S    07:14   0:00 [ksoftirqd/15]
+root         113  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/15:0H-kblockd]
+root         114  0.0  0.0      0     0 ?        S    07:14   0:00 [kdevtmpfs]
+root         115  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-inet_frag_wq]
+root         116  0.0  0.0      0     0 ?        I    07:14   0:00 [rcu_tasks_kthread]
+root         117  0.0  0.0      0     0 ?        I    07:14   0:00 [rcu_tasks_rude_kthread]
+root         118  0.0  0.0      0     0 ?        S    07:14   0:00 [kauditd]
+root         119  0.0  0.0      0     0 ?        S    07:14   0:00 [oom_reaper]
+root         121  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-writeback]
+root         122  0.0  0.0      0     0 ?        S    07:14   0:00 [kcompactd0]
+root         123  0.0  0.0      0     0 ?        SN   07:14   0:00 [ksmd]
+root         124  0.0  0.0      0     0 ?        SN   07:14   0:00 [khugepaged]
+root         125  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-bio_complete]
+root         126  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-kblockd]
+root         127  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-blkcg_punt_bio]
+root         128  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-kintegrityd]
+root         129  0.0  0.0      0     0 ?        S    07:14   0:00 [irq/9-acpi]
+root         130  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-tpm_dev_wq]
+root         131  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-ata_sff]
+root         133  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-md_bitmap]
+root         134  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-edac-poller]
+root         135  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-devfreq_wq]
+root         136  0.0  0.0      0     0 ?        S    07:14   0:00 [watchdogd]
+root         139  0.0  0.0      0     0 ?        S    07:14   0:00 [irq/27-AMD-Vi]
+root         141  0.0  0.0      0     0 ?        S    07:14   0:00 [kswapd0]
+root         142  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-cryptd]
+root         145  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-kthrotld]
+root         147  0.0  0.0      0     0 ?        S    07:14   0:00 [irq/36-pciehp]
+root         148  0.0  0.0      0     0 ?        S    07:14   0:00 [irq/40-pciehp]
+root         149  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-acpi_thermal_pm]
+root         152  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-dm_bufio_cache]
+root         156  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-mld]
+root         157  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-ipv6_addrconf]
+root         158  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-kstrp]
+root         248  0.0  0.0      0     0 ?        S    07:14   0:00 [irq/28-ACPI:Event]
+root         249  0.0  0.0      0     0 ?        S    07:14   0:00 [irq/29-ACPI:Event]
+root         250  0.0  0.0      0     0 ?        S    07:14   0:00 [irq/30-ACPI:Event]
+root         251  0.0  0.0      0     0 ?        S    07:14   0:00 [irq/31-ACPI:Event]
+root         252  0.0  0.0      0     0 ?        S    07:14   0:00 [irq/32-ACPI:Event]
+root         253  0.0  0.0      0     0 ?        S    07:14   0:00 [irq/33-ACPI:Event]
+root         254  0.0  0.0      0     0 ?        S    07:14   0:00 [irq/34-ACPI:Event]
+root         255  0.0  0.0      0     0 ?        S    07:14   0:00 [irq/35-ACPI:Event]
+root         465  0.0  0.0      0     0 ?        S    07:14   0:00 [irq/56-1025174B:00]
+root         471  0.0  0.0      0     0 ?        S    07:14   0:19 [irq/57-ELAN0A05:00]
+root         492  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-nvme-wq]
+root         493  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-nvme-reset-wq]
+root         494  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-nvme-delete-wq]
+root         495  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-nvme-auth-wq]
+root         499  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-USBC000:00-con1]
+root         500  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/2:1H-kblockd]
+root         502  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-notifier_wq]
+root         503  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-amdxdna_js]
+root         504  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-amdxdna_js]
+root         505  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-amdxdna_js]
+root         506  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-amdxdna_js]
+root         507  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-amdxdna_js]
+root         508  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-amdxdna_js]
+root         509  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-amdxdna_js]
+root         510  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-amdxdna_js]
+root         511  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-amdxdna_js]
+root         512  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-amdxdna_js]
+root         513  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-amdxdna_js]
+root         514  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-amdxdna_js]
+root         515  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-amdxdna_js]
+root         516  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-amdxdna_js]
+root         517  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-amdxdna_js]
+root         518  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-amdxdna_js]
+root         529  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-amdgpu-reset-dev]
+root         530  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-ttm]
+root         531  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-amdgpu_dm_hpd_rx_offload_wq]
+root         532  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-amdgpu_dm_hpd_rx_offload_wq]
+root         533  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-amdgpu_dm_hpd_rx_offload_wq]
+root         534  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-amdgpu_dm_hpd_rx_offload_wq]
+root         535  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-amdgpu_dm_hpd_rx_offload_wq]
+root         536  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-amdgpu_dm_hpd_rx_offload_wq]
+root         537  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-amdgpu_dm_hpd_rx_offload_wq]
+root         538  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-amdgpu_dm_hpd_rx_offload_wq]
+root         539  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-amdgpu_dm_hpd_rx_offload_wq]
+root         540  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-amdgpu_dm_hpd_rx_offload_wq]
+root         541  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-dm_vblank_control_workqueue]
+root         542  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-hdmi_frl_status_polling_wq]
+root         543  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-amdgpu_dm_hpd_wq]
+root         544  0.0  0.0      0     0 ?        S    07:14   0:00 [card1-crtc0]
+root         545  0.0  0.0      0     0 ?        S    07:14   0:00 [card1-crtc1]
+root         546  0.0  0.0      0     0 ?        S    07:14   0:00 [card1-crtc2]
+root         547  0.0  0.0      0     0 ?        S    07:14   0:00 [card1-crtc3]
+root         548  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-gfx_0.0.0]
+root         549  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-gfx_0.1.0]
+root         550  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-comp_1.0.0]
+root         551  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-comp_1.1.0]
+root         552  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-comp_1.2.0]
+root         553  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-comp_1.3.0]
+root         554  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-comp_1.0.1]
+root         555  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-comp_1.1.1]
+root         556  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-comp_1.2.1]
+root         557  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-comp_1.3.1]
+root         558  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-sdma0]
+root         559  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-vcn_unified_0]
+root         560  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-jpeg_dec_0]
+root         561  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-vpe]
+root         576  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-btrfs-worker]
+root         577  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-btrfs-delalloc]
+root         578  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-btrfs-flush_delalloc]
+root         579  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-btrfs-cache]
+root         580  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-btrfs-fixup]
+root         581  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-btrfs-endio]
+root         582  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-btrfs-endio-meta]
+root         583  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-btrfs-rmw]
+root         584  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-btrfs-endio-write]
+root         585  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-btrfs-freespace-write]
+root         586  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-btrfs-delayed-meta]
+root         587  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-btrfs-qgroup-rescan]
+root         588  0.0  0.0      0     0 ?        S    07:14   0:00 [btrfs-cleaner]
+root         589  0.0  0.0      0     0 ?        S    07:14   0:13 [btrfs-transaction]
+root         616  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/7:1H-kblockd]
+root         618  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/3:1H-kblockd]
+root         626  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/4:1H-kblockd]
+root         627  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/6:1H-kblockd]
+root         629  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/8:1H-kblockd]
+root         630  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/5:1H-kblockd]
+root         631  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/13:1H-kblockd]
+root         634  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/14:1H-kblockd]
+root         635  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/9:1H-kblockd]
+root         636  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/10:1H-kblockd]
+root         638  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/12:1H-kblockd]
+root         653  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/15:1H-kblockd]
+root         658  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/11:1H-kblockd]
+root         663  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/0:1H-kblockd]
+root         681  0.0  0.0      0     0 ?        S    07:14   0:00 [psimon]
+root         685  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/1:1H-kblockd]
+root         692  0.3  0.4 309860 153984 ?       Ss   07:14   1:25 /usr/lib/systemd/systemd-journald
+root         726  0.0  0.0  15300  6020 ?        Ss   07:14   0:00 /usr/lib/systemd/systemd-userdbd
+systemd+     733  0.0  0.0  23144 15024 ?        Ss   07:14   0:02 /usr/lib/systemd/systemd-resolved
+root         736  0.0  0.0  43380 17004 ?        Ss   07:14   0:01 /usr/lib/systemd/systemd-udevd
+root         746  0.0  0.0      0     0 ?        S    07:14   0:00 [psimon]
+root         916  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-cfg80211]
+systemd+     930  0.0  0.0  16040  7360 ?        Ss   07:14   0:12 /usr/lib/systemd/systemd-oomd
+root         994  0.4  0.0      0     0 ?        S    07:14   1:32 [irq/130-rtw89_pci]
+root        1007  0.0  0.0      0     0 ?        S    07:14   0:00 [jbd2/nvme0n1p5-8]
+root        1009  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-ext4-rsv-conversion]
+root        1079  0.0  0.0  29488  3004 ?        S<sl 07:14   0:00 /usr/bin/auditd
+root        1081  0.0  0.0   6992  3852 ?        S<   07:14   0:00 /usr/sbin/sedispatch
+dbus        1108  0.0  0.0   9892  5212 ?        Ss   07:14   0:00 /usr/bin/dbus-broker-launch --scope system --audit
+dbus        1110  0.0  0.0  11196  7216 ?        S    07:14   0:02 dbus-broker --log 10 --controller 9 --machine-id f238716a84084927adae15d1df2dea9f --max-bytes 536870912 --max-fds 4096 --max-matches 131072 --audit
+avahi       1114  0.0  0.0   6900  5040 ?        Ss   07:14   0:00 avahi-daemon: running [fedora.local]
+root        1115  0.0  0.0  10260  6716 ?        Ss   07:14   0:00 /usr/libexec/bluetooth/bluetoothd
+root        1119  0.0  0.1 372964 52604 ?        Ssl  07:14   0:00 /usr/bin/python3 -sP /usr/bin/firewalld --nofork --nopid
+root        1125  0.0  0.0  81488  4508 ?        Ssl  07:14   0:01 /usr/sbin/irqbalance
+chrony      1127  0.0  0.0  86932  6820 ?        Ss   07:14   0:00 /usr/sbin/chronyd -n -F 2
+polkitd     1138  0.0  0.0 612520 13488 ?        Ssl  07:14   0:01 /usr/lib/polkit-1/polkitd --no-debug --log-level=notice
+rtkit       1141  0.0  0.0  21992  3656 ?        SNsl 07:14   0:00 /usr/libexec/rtkit-daemon
+root        1144  0.0  0.0  10304  6156 ?        Ss   07:14   0:00 /usr/bin/smartd -n -q never --capabilities=mail
+root        1150  0.0  0.0 531792  7440 ?        Ssl  07:14   0:00 /usr/libexec/switcheroo-control
+root        1156  0.0  0.0  16196  8164 ?        Ss   07:14   0:00 /usr/lib/systemd/systemd-homed
+root        1162  0.0  0.0 618044 15948 ?        Ssl  07:14   0:00 /usr/libexec/udisks2/udisksd
+root        1166  0.0  0.0 544600 13496 ?        Ssl  07:14   0:02 /usr/libexec/upowerd
+root        1192  0.0  0.0 535000  9100 ?        Ssl  07:14   0:03 /usr/libexec/accounts-daemon
+root        1206  0.0  0.0  20304 11948 ?        Ss   07:14   0:05 /usr/lib/systemd/systemd-logind
+root        1217  0.0  0.0      0     0 ?        S    07:14   0:00 [psimon]
+root        1236  0.0  0.0   5124  3588 ?        SNs  07:14   0:00 /usr/sbin/alsactl -s -n 19 -c -E ALSA_CONFIG_PATH=/etc/alsa/alsactl.conf --initfile=/lib/alsa/init/00main rdaemon
+avahi       1243  0.0  0.0   6760  1816 ?        S    07:14   0:00 avahi-daemon: chroot helper
+root        1326  0.0  0.0 391736 13896 ?        Ssl  07:14   0:00 /usr/bin/ModemManager
+root        1328  0.0  0.0 534432  8564 ?        Ssl  07:14   0:00 /usr/libexec/boltd
+root        1478  0.1  0.0 784392 26396 ?        Ssl  07:14   0:38 /usr/bin/NetworkManager --no-daemon
+root        1649  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-iprt-VBoxWQueue]
+root        1653  0.0  0.0      0     0 ?        S    07:14   0:00 [iprt-VBoxTscThread]
+root        1716  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-rpciod]
+root        1717  0.0  0.0      0     0 ?        I<   07:14   0:00 [kworker/R-xprtiod]
+root        1722  0.3  0.0  17448 12516 ?        Ss   07:14   1:15 /usr/sbin/wpa_supplicant -c /etc/wpa_supplicant/wpa_supplicant.conf -u -s
+root        1743  0.0  0.0 253376 11848 ?        Ss   07:14   0:00 /usr/bin/cupsd -l
+root        1744  0.0  0.0 283008  8452 ?        Ssl  07:14   0:00 /usr/bin/gssproxy -i
+root        1745  0.0  0.1 2547588 43328 ?       Ssl  07:14   0:12 /snap/tailscale/169/bin/tailscaled --socket /var/snap/tailscale/common/socket/tailscaled.sock --statedir /var/snap/tailscale/common --verbose 10
+root        1746  0.0  0.0   9144  6820 ?        Ss   07:14   0:00 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+root        1748  0.0  0.1 502928 38576 ?        Ssl  07:14   0:05 /usr/bin/python3 -Es /usr/sbin/tuned -l -P
+vnstat      1750  0.0  0.0   5968  4652 ?        Ss   07:14   0:01 /usr/sbin/vnstatd --nodaemon
+root        1809  0.0  0.1 499772 35380 ?        Ssl  07:14   0:02 /usr/bin/python3 -Es /usr/sbin/tuned-ppd -l
+root        1822  0.0  0.1 2918240 40588 ?       Ssl  07:14   0:01 /usr/libexec/snapd/snapd
+ollama      1974  0.0  0.1 2690024 34760 ?       Ssl  07:14   0:00 /usr/local/bin/ollama serve
+root        1976  0.2  0.2 1014344 66044 ?       Ssl  07:14   0:44 /usr/sbin/rsyslogd -n
+root        1984  0.0  0.1 803980 36908 ?        Ssl  07:14   0:08 /usr/bin/anydesk --service
+root        1985  0.0  0.0   5292  3340 ?        Ss   07:14   0:00 /usr/sbin/atd -f
+root        1986  0.0  0.0 232960  4148 ?        Ss   07:14   0:00 /usr/sbin/crond -n
+root        2012  0.0  0.0 410004 30016 ?        Ssl  07:14   0:00 /usr/bin/plasmalogin
+root        2036  0.0  0.0 306612  7688 ?        Ssl  07:14   0:00 /usr/libexec/uresourced
+root        2308  0.0  0.0      0     0 ?        S<   07:14   0:00 [krfcommd]
+root        2683  0.0  0.1 340584 34352 ?        S    07:59   0:00 /usr/libexec/plasmalogin-helper --socket /tmp/plasmalogin-auth-9a27e5d6-4a77-4d58-8da3-c9a09f1360c4 --id 1 --start /usr/libexec/plasma-dbus-run-session-if-needed /usr/bin/startplasma-wayland --user YOUSIF
+YOUSIF      2689  0.0  0.0  25592 16400 ?        Ss   07:59   0:01 /usr/lib/systemd/systemd --user
+YOUSIF      2691  0.0  0.0  16892  3216 ?        S    07:59   0:00 (sd-pam)
+YOUSIF      2708  0.0  0.0 131624 15644 ?        Ssl  07:59   0:00 /usr/bin/skwd-walld --wait-for-session
+YOUSIF      2711  0.0  0.0   9348  4920 ?        Ss   07:59   0:00 /usr/bin/dbus-broker-launch --scope user
+YOUSIF      2713  0.0  0.0  11472  9364 ?        S    07:59   0:06 dbus-broker --log 11 --controller 10 --machine-id f238716a84084927adae15d1df2dea9f --max-bytes 100000000000000 --max-fds 25000000000000 --max-matches 5000000000
+YOUSIF      2716  0.0  0.2 703384 80932 ?        SLl  07:59   0:00 /usr/bin/ksecretd --pam-login 9 10
+YOUSIF      2717  0.0  0.1 450236 37632 tty2     Ssl+ 07:59   0:00 /usr/bin/startplasma-wayland
+YOUSIF      2825  0.0  0.0 540884 10156 ?        Ssl  07:59   0:00 /usr/libexec/gvfsd
+YOUSIF      2883  0.0  0.0 164168  6232 ?        Ssl  07:59   0:00 /usr/libexec/dconf-service
+YOUSIF      2975  0.0  0.0 386100 21576 ?        Ssl  07:59   0:00 /usr/bin/kwin_wayland_wrapper --xwayland
+YOUSIF      2976  0.0  0.0 382572 10456 ?        Ssl  07:59   0:00 /usr/libexec/uresourced --user
+YOUSIF      2984  5.2  1.3 7564016 443888 ?      Sl   07:59  16:28 /usr/bin/kwin_wayland --wayland-fd 7 --socket wayland-1 --xwayland-fd 8 --xwayland-fd 9 --xwayland-display :0 --xwayland-initfd 11 --xwayland-init-display :1 --xwayland-xauthority /run/user/1000/xauth_dtxlGb --xwayland
+YOUSIF      2987  0.0  0.0 342296 14972 ?        S<sl 07:59   0:03 /usr/bin/pipewire
+YOUSIF      2988  0.0  0.0 409280 31328 ?        Ssl  07:59   0:00 /usr/bin/ksmserver
+YOUSIF      2991  0.0  0.3 1857520 120512 ?      Ssl  07:59   0:05 /usr/bin/kded6
+YOUSIF      2992  0.0  0.1 1103692 34976 ?       S<sl 07:59   0:07 /usr/bin/wireplumber
+YOUSIF      3010  0.5  1.7 8236724 544648 ?      Ssl  07:59   1:43 /usr/bin/plasmashell --no-respawn
+YOUSIF      3180  0.0  0.6 2532860 222444 ?      Sl   07:59   0:06 /usr/bin/plasma-keyboard
+YOUSIF      3190  0.0  0.1 895824 50684 ?        Ssl  07:59   0:02 /usr/libexec/kactivitymanagerd
+YOUSIF      3207  0.0  0.3 865348 118060 ?       Ssl  07:59   0:00 /usr/bin/krdpserver
+YOUSIF      3209  0.0  0.0 463312 29016 ?        Ssl  07:59   0:00 /usr/bin/gmenudbusmenuproxy
+YOUSIF      3210  0.0  0.2 625364 76284 ?        Ssl  07:59   0:00 /usr/bin/kaccess
+YOUSIF      3211  0.0  0.7 2641792 240544 ?      Ssl  07:59   0:01 /usr/libexec/kf6/polkit-kde-authentication-agent-1
+YOUSIF      3212  0.0  0.1 1144440 62960 ?       Ssl  07:59   0:07 /usr/libexec/org_kde_powerdevil
+YOUSIF      3213  0.0  0.0 462556 28048 ?        Ssl  07:59   0:00 /usr/bin/xembedsniproxy
+YOUSIF      3214  0.0  0.0   8888  5440 ?        Ss   07:59   0:00 /usr/bin/ssh-agent -D
+YOUSIF      3220  0.0  0.3 1087024 115856 ?      Sl   07:59   0:01 /usr/bin/Xwayland :0 -auth /run/user/1000/xauth_dtxlGb -listenfd 8 -listenfd 9 -displayfd 114 -wm 116 -initfd 11 -rootless
+YOUSIF      3332  0.0  0.0 381156  8260 ?        Ssl  07:59   0:00 /usr/libexec/at-spi-bus-launcher
+YOUSIF      3345  0.0  0.0   9220  4416 ?        S    07:59   0:00 /usr/bin/dbus-broker-launch --config-file=/usr/share/defaults/at-spi2/accessibility.conf --scope user
+YOUSIF      3349  0.0  0.0   5404  3244 ?        S    07:59   0:00 dbus-broker --log 10 --controller 9 --machine-id f238716a84084927adae15d1df2dea9f --max-bytes 100000000000000 --max-fds 6400000 --max-matches 5000000000
+YOUSIF      3376  0.0  0.0 168908  7812 ?        Ssl  07:59   0:00 /usr/libexec/at-spi2-registryd --use-gnome-session
+YOUSIF      3480  0.0  0.0 410444 19320 ?        S<sl 07:59   0:03 /usr/bin/pipewire-pulse
+YOUSIF      3577  0.0  0.0   8320  4836 ?        S    07:59   0:00 /usr/bin/xsettingsd
+YOUSIF      3578  0.0  0.0  48440  8836 ?        Ss   07:59   0:00 /usr/libexec/bluetooth/obexd
+YOUSIF      3605  0.0  0.2 1004084 90184 ?       Ssl  07:59   0:00 /usr/bin/flameshot
+YOUSIF      3606  0.0  0.1 3010172 50784 ?       Ssl  07:59   0:07 /usr/bin/anydesk --tray
+YOUSIF      3610  0.0  0.0 1169732 22272 ?       Ssl  07:59   0:11 /usr/bin/ruby-mri /usr/local/bin/fusuma
+YOUSIF      3621  0.0  0.0 513840 21952 ?        Ssl  07:59   0:00 /usr/bin/abrt-applet --gapplication-service
+YOUSIF      3628  0.0  0.3 1093684 103548 ?      Ssl  07:59   0:02 /usr/bin/kdeconnectd
+YOUSIF      3631  0.0  0.1 2164404 60192 ?       Ssl  07:59   0:00 /usr/bin/python3 -Es /usr/bin/seapplet
+YOUSIF      3644  0.2  0.4 11159268 142628 ?     Ssl  07:59   0:48 /opt/xdm-app/bin/xdm-app --minimized
+YOUSIF      3652  0.0  0.0 402212 30208 ?        Ssl  07:59   0:00 /usr/bin/kunifiedpush-distributor
+YOUSIF      3662  0.0  0.0 1144712 20688 ?       Ssl  07:59   0:17 /usr/libexec/xdg-desktop-portal
+YOUSIF      3685  0.0  0.0 542352  9456 ?        Ssl  07:59   0:00 /usr/libexec/geoclue-2.0/demos/agent
+YOUSIF      3700  0.0  0.3 1083732 96440 ?       Ssl  07:59   0:01 /usr/libexec/DiscoverNotifier --check-delay 20
+YOUSIF      3703  0.0  0.4 1210832 135528 ?      Ssl  07:59   0:01 /usr/bin/kalendarac
+YOUSIF      3711  0.0  0.1 268907816 50724 ?     SNsl 07:59   0:00 /usr/libexec/kf6/baloo_file
+YOUSIF      3724  0.0  0.0 531208  6472 ?        Ssl  07:59   0:00 /usr/libexec/xdg-permission-store
+YOUSIF      3749  0.0  0.0 838676  9256 ?        Ssl  07:59   0:00 /usr/libexec/xdg-document-portal
+root        3768  0.0  0.0 554632 15236 ?        Ssl  07:59   0:00 /usr/sbin/abrt-dbus -t133
+YOUSIF      3769  0.0  0.0 533472 25224 ?        Ssl  07:59   0:00 /usr/libexec/kf6/baloo_idle_monitor
+root        3771  0.0  0.0   2612  1948 ?        Ss   07:59   0:00 fusermount3 -o rw,nosuid,nodev,fsname=portal,auto_unmount,subtype=portal -- /run/user/1000/doc
+YOUSIF      3780  0.0  0.2 852152 81004 ?        Ssl  07:59   0:08 /usr/libexec/xdg-desktop-portal-kde
+YOUSIF      3956  0.0  0.0 392660  6772 ?        Ssl  07:59   0:00 /usr/libexec/gvfsd-metadata
+YOUSIF      3968  0.0  0.0   3828  2312 ?        S    07:59   0:00 bwrap --unshare-all --die-with-parent --chdir / --ro-bind /usr /usr --dev /dev --ro-bind-try /etc/ld.so.cache /etc/ld.so.cache --ro-bind-try /nix/store /nix/store --tmpfs /tmp-home --tmpfs /tmp-run --clearenv --setenv HOME /tmp-home --setenv XDG_RUNTIME_DIR /tmp-run --setenv XDG_RUNTIME_DIR /run/user/1000 --symlink /usr/lib /lib --symlink /usr/lib64 /lib64 --seccomp 157 /usr/libexec/glycin-loaders/2+/glycin-image-rs --dbus-fd 156
+YOUSIF      3973  0.0  0.0   3828  1420 ?        S    07:59   0:00 bwrap --unshare-all --die-with-parent --chdir / --ro-bind /usr /usr --dev /dev --ro-bind-try /etc/ld.so.cache /etc/ld.so.cache --ro-bind-try /nix/store /nix/store --tmpfs /tmp-home --tmpfs /tmp-run --clearenv --setenv HOME /tmp-home --setenv XDG_RUNTIME_DIR /tmp-run --setenv XDG_RUNTIME_DIR /run/user/1000 --symlink /usr/lib /lib --symlink /usr/lib64 /lib64 --seccomp 157 /usr/libexec/glycin-loaders/2+/glycin-image-rs --dbus-fd 156
+YOUSIF      3974  0.0  0.0 145240  6760 ?        Sl   07:59   0:00 /usr/libexec/glycin-loaders/2+/glycin-image-rs --dbus-fd 156
+YOUSIF      4024  0.0  0.0   9024  6552 ?        S    07:59   0:14 libinput-debug-events
+YOUSIF      4027  0.0  0.0 231784  2656 ?        S    07:59   0:02 grep -v POINTER_ --line-buffered
+YOUSIF      4036  0.0  0.0 177688 10600 ?        Ssl  07:59   0:00 /usr/libexec/imsettings-daemon --replace
+YOUSIF      4061  0.0  0.0 716856 26972 ?        Ssl  07:59   0:00 /usr/libexec/xdg-desktop-portal-gtk
+YOUSIF      4074  0.0  0.1 624772 53212 ?        Ssl  07:59   0:00 /usr/bin/akonadi_control
+YOUSIF      4079  0.0  0.1 2668576 49544 ?       Sl   07:59   0:00 /usr/bin/akonadiserver
+YOUSIF      4113  0.0  0.2 8592514964 93056 ?    Sl   07:59   0:02 /usr/bin/mysqld --defaults-file=/home/YOUSIF/.local/share/akonadi/mysql.conf --datadir=/home/YOUSIF/.local/share/akonadi/db_data/ --socket=/run/user/1000/akonadi/mysql.socket --pid-file=/run/user/1000/akonadi/mysql.pid
+root        4175  0.0  0.0      0     0 ?        I<   07:59   0:00 [kworker/R-dio/nvme0n1p6]
+YOUSIF      4228  0.0  0.0  94320 22436 ?        Sl   07:59   0:00 /usr/bin/skwd-wall-still * /home/YOUSIF/Pictures/Wallpapers/wallhaven-mly598.jpg --frame-stream 2560x1600 --stream-output eDP-1 --stream-logical 2048x1280 --frame-fd 4 --fill-mode fit
+YOUSIF      4268  0.0  0.4 1212828 134188 ?      Sl   07:59   0:00 /usr/bin/akonadi_archivemail_agent --identifier akonadi_archivemail_agent
+YOUSIF      4269  0.0  0.1 512960 35992 ?        Sl   07:59   0:00 /usr/bin/akonadi_birthdays_resource --identifier akonadi_birthdays_resource
+YOUSIF      4270  0.0  0.1 511188 35544 ?        Sl   07:59   0:00 /usr/bin/akonadi_contacts_resource --identifier akonadi_contacts_resource_0
+YOUSIF      4271  0.0  0.2 778840 81612 ?        Sl   07:59   0:00 /usr/bin/akonadi_followupreminder_agent --identifier akonadi_followupreminder_agent
+YOUSIF      4272  0.0  0.1 513372 39516 ?        Sl   07:59   0:00 /usr/bin/akonadi_ical_resource --identifier akonadi_ical_resource_0
+YOUSIF      4273  0.0  0.1 536120 45872 ?        SNl  07:59   0:00 /usr/bin/akonadi_indexing_agent --identifier akonadi_indexing_agent
+YOUSIF      4274  0.0  0.1 527688 42100 ?        Sl   07:59   0:00 /usr/bin/akonadi_maildir_resource --identifier akonadi_maildir_resource_0
+YOUSIF      4275  0.0  0.2 779708 81576 ?        Sl   07:59   0:00 /usr/bin/akonadi_maildispatcher_agent --identifier akonadi_maildispatcher_agent
+YOUSIF      4276  0.0  0.4 1212944 134612 ?      Sl   07:59   0:00 /usr/bin/akonadi_mailfilter_agent --identifier akonadi_mailfilter_agent
+YOUSIF      4277  0.0  0.2 791220 88044 ?        Sl   07:59   0:00 /usr/bin/akonadi_mailmerge_agent --identifier akonadi_mailmerge_agent
+YOUSIF      4278  0.0  0.2 779212 80132 ?        Sl   07:59   0:00 /usr/bin/akonadi_migration_agent --identifier akonadi_migration_agent
+YOUSIF      4279  0.0  0.2 795400 88036 ?        Sl   07:59   0:00 /usr/bin/akonadi_newmailnotifier_agent --identifier akonadi_newmailnotifier_agent
+YOUSIF      4280  0.0  0.4 1133696 131732 ?      Sl   07:59   0:00 /usr/bin/akonadi_sendlater_agent --identifier akonadi_sendlater_agent
+YOUSIF      4281  0.0  0.4 1137216 132580 ?      Sl   07:59   0:00 /usr/bin/akonadi_unifiedmailbox_agent --identifier akonadi_unifiedmailbox_agent
+YOUSIF      4393  0.0  0.0 232232  3896 ?        Ss   07:59   0:00 /bin/bash /usr/bin/brave-browser-stable
+YOUSIF      4397  0.0  0.0 230792  2140 ?        S    07:59   0:00 cat
+YOUSIF      4398  0.0  0.0 230792  2140 ?        S    07:59   0:00 cat
+YOUSIF      4399  5.7  2.5 56501004 818488 ?     Sl   07:59  18:03 /opt/brave.com/brave/brave
+YOUSIF      4401  0.0  0.0 54548988 4372 ?       Sl   07:59   0:00 /opt/brave.com/brave/chrome_crashpad_handler --monitor-self --monitor-self-annotation=ptype=crashpad-handler --user-stream-region=4,65568 --database=/home/YOUSIF/.config/BraveSoftware/Brave-Browser/Crash Reports --url=https://cr.brave.com --annotation=lsb-release=Fedora Linux 44 (KDE Plasma Desktop Edition) --annotation=plat=Linux --annotation=prod=Chrome_Linux --annotation=ver=158.1.100.59 --initial-client-fd=7 --shared-client-connection
+YOUSIF      4403  0.0  0.0 54540704 3832 ?       Sl   07:59   0:00 /opt/brave.com/brave/chrome_crashpad_handler --no-periodic-tasks --monitor-self-annotation=ptype=crashpad-handler --database=/home/YOUSIF/.config/BraveSoftware/Brave-Browser/Crash Reports --url=https://cr.brave.com --annotation=lsb-release=Fedora Linux 44 (KDE Plasma Desktop Edition) --annotation=plat=Linux --annotation=prod=Chrome_Linux --annotation=ver=158.1.100.59 --initial-client-fd=4 --shared-client-connection
+YOUSIF      4416  0.0  0.2 55542536 81612 ?      S    07:59   0:00 /opt/brave.com/brave/brave --type=zygote --no-zygote-sandbox --crashpad-handler-pid=4401 --enable-crash-reporter=, --change-stack-guard-on-fork=enable
+YOUSIF      4417  0.0  0.2 55542524 81616 ?      S    07:59   0:00 /opt/brave.com/brave/brave --type=zygote --crashpad-handler-pid=4401 --enable-crash-reporter=, --change-stack-guard-on-fork=enable
+YOUSIF      4419  0.0  0.0 55542552 23264 ?      S    07:59   0:03 /opt/brave.com/brave/brave --type=zygote --crashpad-handler-pid=4401 --enable-crash-reporter=, --change-stack-guard-on-fork=enable
+YOUSIF      4454  2.2  0.8 56272168 285256 ?     Sl   07:59   7:07 /opt/brave.com/brave/brave --type=gpu-process --gpu-recent-crash-count=0 --ozone-platform=wayland --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=4401 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --gpu-preferences=YAAAAAAAAAChAACBAAAAAAAAAAAAAGAASAAAAAAAAAABAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAwAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAMAAAAAQAAAAAAAAAAAAAACAAAAAAAAAAIAAAAAAAAAA== --shared-files --metrics-shmem-handle=4,i,16287144544721482526,856283444816351159,262144 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190708988185955192
+YOUSIF      4456  0.3  0.5 55395648 170668 ?     Sl   07:59   1:05 /opt/brave.com/brave/brave --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=4401 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,6117051680878649843,16213074919478509934,524288 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190708989122997041
+YOUSIF      4498  0.0  0.2 55629336 71052 ?      Sl   07:59   0:09 /opt/brave.com/brave/brave --type=utility --utility-sub-type=storage.mojom.StorageService --lang=en-US --service-sandbox-type=utility --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=4401 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,14596985847504809194,3572331672924361254,524288 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190708990060038890
+YOUSIF      4584  0.0  0.5 1521568052 162576 ?   Sl   07:59   0:04 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --extension-process --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=11 --launch-time-ticks=51818853 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,6008886866925173318,13772683434417207345,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190708996619331833
+YOUSIF      4608  0.5  0.5 1521570936 182604 ?   Sl   07:59   1:41 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --extension-process --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=13 --launch-time-ticks=51839565 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,15667741377539681223,17358757721279780489,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190708998493415531
+YOUSIF      4656  0.0  0.4 1521562804 152560 ?   Sl   07:59   0:03 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --extension-process --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=17 --launch-time-ticks=51877024 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,18065367979406075356,6197046743872486781,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709002241582927
+YOUSIF      5131  0.0  0.2 862336 80564 ?        SLsl 07:59   0:00 /usr/bin/kwalletd6
+YOUSIF      5132  0.0  0.4 1521575224 151584 ?   Sl   07:59   0:02 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --extension-process --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=71 --launch-time-ticks=52872695 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,8443040655771898455,16976377457599060590,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709052841842773
+YOUSIF      5148  0.2  1.2 1519379732 402280 ?   Sl   07:59   0:40 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=58 --launch-time-ticks=53124071 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,4689011812535322002,7370292451532767754,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709040660298736
+YOUSIF      5392  0.4  1.5 1521584292 503728 ?   Sl   07:59   1:17 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=72 --launch-time-ticks=53359573 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,13230823108122258199,10494102999968278994,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709053778884622
+YOUSIF      5469  1.3  1.6 1519371284 522464 ?   Sl   07:59   4:08 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=74 --launch-time-ticks=54165165 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,16961568293620619392,15743424407972048362,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709055652968320
+YOUSIF      5493  0.0  0.2 781792 82664 ?        Sl   07:59   0:00 /usr/bin/plasma-browser-integration-host chrome-extension://cimiefiiaegbelhefglklhhakcgmhkai/
+YOUSIF      5511  0.0  0.5 1519332372 162776 ?   Sl   07:59   0:01 /opt/brave.com/brave/brave --type=renderer --top-chrome-webui --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=76 --launch-time-ticks=54961878 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,14171997399490811253,17785690162580919196,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709057527052018
+pcscd       5582  0.0  0.0 322988  8120 ?        Ssl  07:59   0:00 /usr/bin/pcscd --foreground --auto-exit
+YOUSIF      5625  0.6  1.6 1521588264 532964 ?   Sl   07:59   2:02 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=78 --launch-time-ticks=57972553 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,11365369098352709069,6513848550776632028,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709059401135716
+YOUSIF      5661  1.1  1.5 1519364308 486996 ?   Sl   07:59   3:30 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=80 --launch-time-ticks=58291657 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,17396965629805872668,7578836131854275182,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709061275219414
+YOUSIF      5706  3.3  2.1 1521615456 700384 ?   Sl   07:59  10:40 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=82 --launch-time-ticks=59332387 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,1850373995771578537,15163410745187181245,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709063149303112
+YOUSIF      5722  0.4  1.5 1521591024 502332 ?   Sl   07:59   1:28 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=83 --launch-time-ticks=60143128 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,4603134071677966801,13276216043266893432,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709064086344961
+YOUSIF      5857  0.0  0.3 55375716 106188 ?     Sl   07:59   0:02 /opt/brave.com/brave/brave --type=utility --utility-sub-type=audio.mojom.AudioService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=4401 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,11889298080354834810,3406817156580898824,524288 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709065023386810
+YOUSIF      6027  0.0  0.6 1519331952 216696 ?   Sl   08:00   0:14 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=91 --launch-time-ticks=72978351 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,7918454464315377734,17128229743558211719,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709071582679753
+YOUSIF      6265  0.9  1.5 1519366440 503444 ?   Sl   08:00   3:07 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=92 --launch-time-ticks=85769334 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,4893476341475626018,9988071512843405270,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709072519721602
+YOUSIF      6313  0.2  1.3 1519349252 433216 ?   Sl   08:00   0:52 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=93 --launch-time-ticks=92610406 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,16596771229448594707,8152114830424791045,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709073456763451
+YOUSIF      6411  0.0  0.0   3828  2364 ?        Ss   08:00   0:00 /usr/bin/bwrap --args 77 -- whatsie
+YOUSIF      6418  0.0  0.0 531760  7300 ?        Ssl  08:00   0:00 /usr/libexec/flatpak-session-helper
+YOUSIF      6423  0.0  0.0   4348  1004 ?        Ss   08:00   0:00 server --sh -n /run/user/1000/.flatpak-helper/pkcs11-flatpak-6418 --provider p11-kit-trust.so pkcs11:model=p11-kit-trust?write-protected=yes
+YOUSIF      6426  0.0  0.0   3828  2368 ?        S    08:00   0:00 /usr/bin/bwrap --args 79 -- /usr/bin/xdg-dbus-proxy --args=78
+YOUSIF      6427  0.0  0.0 457752  6624 ?        Sl   08:00   0:00 /usr/bin/xdg-dbus-proxy --args=78
+YOUSIF      6430  0.0  0.0   3836  1624 ?        S    08:00   0:00 /usr/bin/bwrap --args 77 -- whatsie
+YOUSIF      6431  2.5  1.7 5268448 567300 ?      Sl   08:00   8:09 whatsie
+YOUSIF      6463  0.0  0.1 34155488 61208 ?      S    08:00   0:00 /app/lib/libexec/QtWebEngineProcess --type=zygote --no-zygote-sandbox --application-name=whatsie --webengine-schemes=qrc:sV --webengine-locales-path=/app/translations/qtwebengine_locales --webengine-resources-path=/app/resources --webengine-dictionaries-path=/home/YOUSIF/.var/app/com.ktechpit.whatsie/data/ktechpit/whatsie/qtwebengine_dictionaries --lang=en
+YOUSIF      6465  0.0  0.0 556148 16268 ?        Ssl  08:00   0:00 /usr/libexec/flatpak-portal
+YOUSIF      6470  0.0  0.0   3828  2412 ?        Ss   08:00   0:00 /usr/bin/bwrap --args 73 -- /app/bin/QtWebEngineProcess --type=zygote --application-name=whatsie --webengine-schemes=qrc:sV --webengine-locales-path=/app/translations/qtwebengine_locales --webengine-resources-path=/app/resources --webengine-dictionaries-path=/home/YOUSIF/.var/app/com.ktechpit.whatsie/data/ktechpit/whatsie/qtwebengine_dictionaries --lang=en
+YOUSIF      6479  0.0  0.0   3836  1704 ?        S    08:00   0:00 /usr/bin/bwrap --args 73 -- /app/bin/QtWebEngineProcess --type=zygote --application-name=whatsie --webengine-schemes=qrc:sV --webengine-locales-path=/app/translations/qtwebengine_locales --webengine-resources-path=/app/resources --webengine-dictionaries-path=/home/YOUSIF/.var/app/com.ktechpit.whatsie/data/ktechpit/whatsie/qtwebengine_dictionaries --lang=en
+YOUSIF      6480  0.0  0.1 34155496 61428 ?      S    08:00   0:00 /app/lib/libexec/QtWebEngineProcess --type=zygote --application-name=whatsie --webengine-schemes=qrc:sV --webengine-locales-path=/app/translations/qtwebengine_locales --webengine-resources-path=/app/resources --webengine-dictionaries-path=/home/YOUSIF/.var/app/com.ktechpit.whatsie/data/ktechpit/whatsie/qtwebengine_dictionaries --lang=en
+YOUSIF      6578  0.0  0.0  21676 19856 ?        S    08:00   0:00 p11-kit-remote --provider p11-kit-trust.so pkcs11:model=p11-kit-trust?write-protected=yes
+YOUSIF      6821  0.9  1.3 1519362560 429228 ?   Sl   08:01   3:07 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=100 --launch-time-ticks=142430924 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,17526765135591661179,7741923061032121789,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709080016056394
+YOUSIF      6844  0.0  0.9 1519340072 302468 ?   Sl   08:01   0:15 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=39 --launch-time-ticks=142919033 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,3508078244503239076,17903483582237191057,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709022856503605
+YOUSIF      6914  0.1  0.8 1519341152 274676 ?   Sl   08:01   0:28 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=32 --launch-time-ticks=147979625 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,8051336099866546119,10894713802390810486,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709016297210662
+YOUSIF      6938  0.1  0.8 1523804992 262732 ?   Sl   08:01   0:24 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=103 --launch-time-ticks=152760710 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,3759366363729225214,16966607548210350494,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709082827181941
+YOUSIF      6977  1.2  1.6 1519365792 529980 ?   Sl   08:01   3:56 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=104 --launch-time-ticks=155131106 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,15599046387629541988,5150125084925981682,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709083764223790
+YOUSIF      6988  0.1  0.8 1519345092 277324 ?   Sl   08:01   0:28 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=31 --launch-time-ticks=158003965 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,1117826510093813997,11391279131145073352,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709015360168813
+YOUSIF      7027  1.0  1.4 1521587660 475144 ?   Sl   08:01   3:23 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=105 --launch-time-ticks=162815395 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,1830993978148096426,1822998306917890662,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709084701265639
+YOUSIF      7041  1.2  1.5 1519370716 506048 ?   Sl   08:01   3:55 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=106 --launch-time-ticks=163626090 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,10839840987400902811,4084462112285727018,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709085638307488
+YOUSIF      7055  1.0  1.5 1519363740 504844 ?   Sl   08:01   3:20 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=107 --launch-time-ticks=164246582 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,15853538478676435096,6882174136356752750,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709086575349337
+YOUSIF      7159  1.1  1.5 1519365792 495868 ?   Sl   08:02   3:27 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=110 --launch-time-ticks=197728632 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,13496060927720804953,15782233447813472470,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709089386474884
+YOUSIF      7183  1.1  1.5 1519370212 497084 ?   Sl   08:02   3:30 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=111 --launch-time-ticks=207432109 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,13382592756655321270,8111994218759580810,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709090323516733
+YOUSIF      7388  0.1  0.7 2423464 230628 ?      Ssl  08:02   0:26 /usr/bin/dolphin --new-window --select /home/YOUSIF/Downloads
+YOUSIF      7492  1.0  1.6 1519365792 512168 ?   Sl   08:02   3:25 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=116 --launch-time-ticks=222576223 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,7879547275740233261,7880939472659325361,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709095008725978
+YOUSIF      7512  1.2  1.8 1519375128 581388 ?   Sl   08:02   4:00 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=117 --launch-time-ticks=227122273 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,10626921002512772496,8432855185314846231,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709095945767827
+YOUSIF      7540  0.9  1.5 1519370716 497960 ?   Sl   08:02   3:02 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=118 --launch-time-ticks=228818735 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,17714527778337171825,11549695281416475940,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709096882809676
+YOUSIF     10772  0.0  0.2 1212576 74136 ?       Sl   08:28   0:02 /app/lib/libexec/QtWebEngineProcess --type=utility --utility-sub-type=audio.mojom.AudioService --lang=en --service-sandbox-type=none --use-gl=angle --application-name=whatsie --webengine-schemes=qrc:sV --webengine-locales-path=/app/translations/qtwebengine_locales --webengine-resources-path=/app/resources --webengine-dictionaries-path=/home/YOUSIF/.var/app/com.ktechpit.whatsie/data/ktechpit/whatsie/qtwebengine_dictionaries --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,9788931801738483390,12224566574259461079,262144 --enable-features=NetworkServiceInProcess2,SharedArrayBuffer,TracingServiceInProcess,WebRTCPipeWireCapturer --disable-features=BackgroundFetch,EyeDropper,InstalledApp,WebOTP,WebPayments,WebUSB,kSanitizeOriginalUrlDuringNavigation --variations-seed-version
+YOUSIF     19442  0.5  1.9 1489648 607892 ?      Ssl  09:44   1:11 /usr/bin/okular /home/YOUSIF/Downloads/Project_4_Operating_Systems.pdf
+YOUSIF     21127  1.0  2.6 1519414964 846872 ?   Sl   09:49   2:07 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=640 --launch-time-ticks=6658913718 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,17569301368969208366,8488757018751362474,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709586018654854
+root       23605  0.3  0.0      0     0 ?        I    10:06   0:45 [kworker/u64:10-btrfs-endio]
+YOUSIF     24543  1.2  2.4 1519401656 794472 ?   Sl   10:10   2:13 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=742 --launch-time-ticks=7900411894 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,8636217288314443150,7116008621220775527,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709681596923452
+YOUSIF     25239  0.1  1.0 1519345284 346732 ?   Sl   10:13   0:21 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=59 --launch-time-ticks=8099354581 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,11543125546576368704,17965612856077639308,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709041597340585
+YOUSIF     28151  5.9  2.7 1519364536 866248 ?   Sl   10:34   9:37 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=888 --launch-time-ticks=9308899237 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,10600948007658848273,18131888660849915149,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190709818405033406
+root       30623  0.3  0.0      0     0 ?        D    10:47   0:26 [kworker/u64:19+events_unbound]
+YOUSIF     32249  0.2  0.6 1439448 201124 ?      Ssl  10:58   0:22 /usr/bin/kitty
+YOUSIF     32259  0.0  0.0 2025912 27484 ?       Sl   10:58   0:00 /usr/bin/kitten __atexit__
+YOUSIF     32266  0.0  0.0 237868  9280 pts/1    Ss   10:58   0:01 /usr/bin/zsh
+YOUSIF     32272  0.0  0.0 2026432 28408 ?       Sl   10:58   0:00 /usr/bin/kitten __watch_conf__ 32249 100 /etc/xdg/kitty/kitty.conf /home/YOUSIF/.config/kitty/kitty.conf
+YOUSIF     35360  0.2  0.6 1521782584 196540 ?   Sl   11:18   0:17 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --extension-process --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=1130 --launch-time-ticks=11996047026 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,14267969107872154643,7555538786288905157,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190710045169160864
+root       36510  0.0  0.0      0     0 ?        I    11:25   0:00 [kworker/8:2-events]
+YOUSIF     37491  0.8  1.0 4318848 337116 ?      Ssl  11:32   0:52 /usr/bin/qbittorrent
+root       37647  0.0  0.0 231796  2436 ?        Ss   11:33   0:01 /sbin/mount.ntfs /dev/nvme0n1p4 /run/media/YOUSIF/SHARE-Y -o rw,uhelper=udisks2,nodev,nosuid,uid=1000,gid=1000,windows_names
+root       37725  0.0  0.0 231648  2356 ?        Ss   11:33   0:00 /sbin/mount.ntfs /dev/nvme0n1p3 /run/media/YOUSIF/00EEC746EEC73328 -o rw,uhelper=udisks2,nodev,nosuid,uid=1000,gid=1000,windows_names
+root       38831  0.3  0.0      0     0 ?        I    11:42   0:19 [kworker/u64:11-events_unbound]
+YOUSIF     38943  0.0  0.5 1519333260 187404 ?   Sl   11:43   0:02 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=1271 --launch-time-ticks=13454233930 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,17069547632320176142,658379127218796141,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190710177292061573
+YOUSIF     38958  0.3  1.0 1519350816 324276 ?   Sl   11:43   0:17 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=1272 --launch-time-ticks=13456232401 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,2526166869542102516,15003904068685228990,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190710178229103422
+YOUSIF     39232  0.0  0.0 240068 10056 pts/1    S+   11:45   0:00 nvim .
+YOUSIF     39233  0.0  0.0 246772 17832 ?        Ss   11:45   0:01 nvim --embed .
+YOUSIF     39934  0.1  0.0 237988  9460 pts/2    Ss   11:48   0:05 /usr/bin/zsh
+root       40898  0.0  0.0      0     0 ?        I<   11:54   0:00 [kworker/u65:12-ttm]
+root       41592  0.3  0.0      0     0 ?        I    11:57   0:16 [kworker/u64:5-btrfs-endio-write]
+root       42301  1.5  0.0      0     0 ?        I    12:00   1:11 [kworker/15:1-events]
+root       42509  0.2  0.0      0     0 ?        I    12:01   0:12 [kworker/u64:7-btrfs-delalloc]
+root       43357  1.0  0.0      0     0 ?        I    12:08   0:43 [kworker/10:2-mm_percpu_wq]
+root       43712  0.2  0.0      0     0 ?        I    12:11   0:11 [kworker/u64:4-btrfs-endio]
+YOUSIF     44019  0.3  0.5 1818896 174908 ?      Ssl  12:13   0:11 /usr/bin/dolphin
+root       45575  0.2  0.0      0     0 ?        I    12:25   0:07 [kworker/u64:1-btrfs-endio-write]
+root       45606  0.1  0.0      0     0 ?        I    12:25   0:03 [kworker/5:0-mm_percpu_wq]
+root       45611  0.3  0.0      0     0 ?        I    12:25   0:10 [kworker/u64:6-btrfs-endio-write]
+root       45649  0.5  0.0      0     0 ?        I    12:26   0:17 [kworker/3:2-mm_percpu_wq]
+root       45727  0.2  0.0      0     0 ?        I    12:26   0:07 [kworker/u64:9-btrfs-endio-write]
+root       46210  0.3  0.0      0     0 ?        I    12:30   0:08 [kworker/u64:16-btrfs-endio-write]
+root       46400  0.1  0.0      0     0 ?        I    12:32   0:02 [kworker/11:2-events]
+root       46451  1.3  0.0      0     0 ?        I    12:33   0:34 [kworker/10:0-cgroup_release]
+root       46524  0.0  0.0      0     0 ?        I    12:34   0:00 [kworker/0:2-events]
+YOUSIF     46677 12.8  2.3 1521633128 740608 ?   Sl   12:35   5:06 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=1550 --launch-time-ticks=16605510471 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,14967410666223111473,4650018793780869506,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190710438726737444
+root       46754  0.0  0.0      0     0 ?        I<   12:36   0:00 [kworker/u65:5-ttm]
+root       46768  0.4  0.0      0     0 ?        I    12:36   0:11 [kworker/4:1-events]
+root       46788  1.1  0.0      0     0 ?        I    12:36   0:26 [kworker/7:1-events]
+root       47342  0.3  0.0      0     0 ?        I    12:40   0:07 [kworker/6:3-events]
+root       47939  0.2  0.0      0     0 ?        I    12:45   0:03 [kworker/u64:15-btrfs-endio]
+root       49105  0.4  0.0      0     0 ?        I    12:52   0:05 [kworker/4:2-mm_percpu_wq]
+YOUSIF     49293  0.1  0.4 1286184108 150816 ?   Sl   12:53   0:02 /app/lib/libexec/QtWebEngineProcess --type=renderer --webengine-schemes=qrc:sV --webengine-locales-path=/app/translations/qtwebengine_locales --webengine-resources-path=/app/resources --webengine-dictionaries-path=/home/YOUSIF/.var/app/com.ktechpit.whatsie/data/ktechpit/whatsie/qtwebengine_dictionaries --disable-accelerated-video-decode --disable-speech-api --touch-events=auto --js-flags=--optimize-for-size --disable-blink-features=EyeDropperAPI,WebOTP,DocumentPictureInPictureAPI --lang=en --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=66 --time-ticks-at-unix-epoch=-1797314335906524 --launch-time-ticks=17649030886 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,9788931801738483390,12224566574259461079,262144 --enable-features=NetworkServiceInProcess2,SharedArrayBuffer,TracingServiceInProcess,WebRTCPipeWireCapturer --disable-features=BackgroundFetch,EyeDropper,InstalledApp,WebOTP,WebPayments,WebUSB,kSanitizeOriginalUrlDuringNavigation --variations-seed-version
+root       49368  0.0  0.0      0     0 ?        I    12:53   0:00 [kworker/1:0-cgroup_free]
+root       49372  0.0  0.0      0     0 ?        I<   12:53   0:00 [kworker/u65:8-rtw89_tx_wq]
+YOUSIF     49373  5.2  3.8 1301489084 1234264 ?  Sl   12:53   1:09 /app/lib/libexec/QtWebEngineProcess --type=renderer --webengine-schemes=qrc:sV --webengine-locales-path=/app/translations/qtwebengine_locales --webengine-resources-path=/app/resources --webengine-dictionaries-path=/home/YOUSIF/.var/app/com.ktechpit.whatsie/data/ktechpit/whatsie/qtwebengine_dictionaries --disable-accelerated-video-decode --disable-speech-api --touch-events=auto --js-flags=--optimize-for-size --disable-blink-features=EyeDropperAPI,WebOTP,DocumentPictureInPictureAPI --lang=en --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=68 --time-ticks-at-unix-epoch=-1797314335906524 --launch-time-ticks=17669566595 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,9788931801738483390,12224566574259461079,262144 --enable-features=NetworkServiceInProcess2,SharedArrayBuffer,TracingServiceInProcess,WebRTCPipeWireCapturer --disable-features=BackgroundFetch,EyeDropper,InstalledApp,WebOTP,WebPayments,WebUSB,kSanitizeOriginalUrlDuringNavigation --variations-seed-version
+YOUSIF     49453  0.0  0.4 1521559852 145608 ?   Sl   12:53   0:00 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --extension-process --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=1640 --launch-time-ticks=17692039991 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,11125875595692671577,4311462372863030868,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190710523060503854
+root       49466  2.9  0.0      0     0 ?        I    12:53   0:38 [kworker/9:2-events]
+root       49468  0.0  0.0      0     0 ?        I    12:53   0:00 [kworker/5:1-events]
+root       49626  0.0  0.0      0     0 ?        I    12:54   0:00 [kworker/15:2]
+root       49763  0.0  0.0      0     0 ?        I    12:55   0:00 [kworker/3:1]
+root       49767  0.1  0.0      0     0 ?        I    12:55   0:01 [kworker/12:0-events]
+root       49868  0.0  0.0      0     0 ?        I    12:56   0:00 [kworker/0:0-events]
+root       50231  0.0  0.0      0     0 ?        I    12:57   0:00 [kworker/2:2-events]
+root       50259  0.0  0.0      0     0 ?        I    12:58   0:00 [kworker/8:3-events]
+YOUSIF     50489  0.6  0.7 2495360 226484 ?      Ssl  12:59   0:06 /usr/bin/dolphin
+root       50589  3.4  0.0      0     0 ?        I    12:59   0:32 [kworker/13:3-events]
+root       50911  0.0  0.0      0     0 ?        I    13:01   0:00 [kworker/9:1-events]
+root       50954  0.0  0.0      0     0 ?        I<   13:01   0:00 [kworker/u65:9-ttm]
+root       50955  0.0  0.0      0     0 ?        I<   13:01   0:00 [kworker/u65:10-ttm]
+root       50956  0.0  0.0      0     0 ?        I<   13:01   0:00 [kworker/u65:11-ttm]
+root       50958  0.0  0.0      0     0 ?        I<   13:01   0:00 [kworker/u65:14-ttm]
+root       51056  0.0  0.0      0     0 ?        I<   13:02   0:00 [kworker/u65:15-ttm]
+root       51067  0.1  0.0      0     0 ?        I    13:02   0:00 [kworker/14:2-events]
+root       51365  0.0  0.0      0     0 ?        I    13:04   0:00 [kworker/u64:8-btrfs-endio-write]
+root       51366  0.2  0.0      0     0 ?        I    13:04   0:01 [kworker/u64:12-btrfs-endio-write]
+root       51367  0.1  0.0      0     0 ?        I    13:04   0:01 [kworker/u64:14-flush-btrfs-1]
+root       51382  0.0  0.0      0     0 ?        I    13:04   0:00 [kworker/1:1-mm_percpu_wq]
+root       51449  3.1  0.0      0     0 ?        I    13:05   0:19 [kworker/13:2-mm_percpu_wq]
+root       51450  0.3  0.0      0     0 ?        I    13:05   0:01 [kworker/6:1-events_freezable]
+root       51463  0.1  0.0      0     0 ?        I    13:05   0:00 [kworker/u64:17-btrfs-endio-write]
+root       51551  0.0  0.0      0     0 ?        I    13:05   0:00 [kworker/7:2-mm_percpu_wq]
+root       51809  8.6  0.0      0     0 ?        I    13:08   0:37 [kworker/9:0-events_power_efficient]
+root       51811  0.1  0.0      0     0 ?        I    13:08   0:00 [kworker/14:1-mm_percpu_wq]
+root       51898  3.1  0.0      0     0 ?        I    13:08   0:12 [kworker/9:3-mm_percpu_wq]
+root       52048  0.0  0.0      0     0 ?        I    13:09   0:00 [kworker/12:1-events]
+root       52056  0.0  0.0      0     0 ?        I    13:09   0:00 [kworker/11:0-events]
+root       52260  0.0  0.0      0     0 ?        I    13:10   0:00 [kworker/2:1-events]
+root       52390  0.0  0.0      0     0 ?        I    13:11   0:00 [kworker/5:2]
+root       52391  0.0  0.0      0     0 ?        I    13:11   0:00 [kworker/9:4-events]
+YOUSIF     52427  0.1  0.5 1521562740 161252 ?   Sl   13:11   0:00 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --extension-process --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=1758 --launch-time-ticks=18759578776 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,26914277527465203,5578349618411086268,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190710633631442036
+root       52481  0.0  0.0      0     0 ?        I    13:11   0:00 [kworker/0:1-events]
+root       52531  0.0  0.0      0     0 ?        I    13:12   0:00 [kworker/7:0]
+root       52626  0.2  0.0      0     0 ?        I    13:12   0:00 [kworker/6:0-mm_percpu_wq]
+root       52631  0.0  0.0  15776  6212 ?        S    13:12   0:00 systemd-userwork: waiting...
+root       52751  0.0  0.0  15776  6216 ?        S    13:13   0:00 systemd-userwork: waiting...
+root       52752  0.0  0.0  15776  6160 ?        S    13:13   0:00 systemd-userwork: waiting...
+YOUSIF     52829  1.4  0.7 1521562676 244056 ?   Sl   13:14   0:00 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --extension-process --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=1776 --launch-time-ticks=18927006792 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,12361774821959503544,5755178825248912166,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190710650498195318
+YOUSIF     52837  0.2  0.4 1521562612 158900 ?   Sl   13:14   0:00 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --extension-process --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=1777 --launch-time-ticks=18927014985 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,13648871696398947633,13720095435216630410,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190710651435237167
+YOUSIF     52866  0.0  0.3 1521452856 118900 ?   Sl   13:14   0:00 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --extension-process --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=1778 --launch-time-ticks=18935295242 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,9499459944626768155,12433946387116867105,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190710652372279016
+root       52894  0.0  0.0      0     0 ?        I<   13:14   0:00 [kworker/u65:0-rtw89_tx_wq]
+YOUSIF     52908  0.0  0.3 1519216436 97704 ?    Sl   13:14   0:00 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=1781 --launch-time-ticks=18940040871 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,4725989165560612147,6046469015694486196,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190710655183404563
+YOUSIF     52927  0.1  0.3 1521452984 125568 ?   Sl   13:14   0:00 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --extension-process --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=1782 --launch-time-ticks=18956869865 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,16102069083588349244,9714332313240677615,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190710656120446412
+root       52939  0.0  0.0      0     0 ?        I    13:14   0:00 [kworker/12:2-mm_percpu_wq]
+root       52953  1.4  0.0      0     0 ?        I    13:14   0:00 [kworker/u64:0-gfx_0.0.0]
+root       52955  0.0  0.0      0     0 ?        I<   13:15   0:00 [kworker/u65:1]
+root       52965  9.7  0.0      0     0 ?        R    13:15   0:01 [kworker/11:1+events_freezable]
+YOUSIF     52988  0.2  0.3 1521452856 117936 ?   Sl   13:15   0:00 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=4401 --enable-crash-reporter=, --extension-process --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --disable-accelerated-video-decode --force-color-profile=srgb --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=1783 --launch-time-ticks=18976658629 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,9815848018114873084,1268114246181467781,1572864 --field-trial-handle=3,i,3838464941567258069,9318243727347981575,262144 --disable-features=Vulkan --variations-seed-version=main@911b652928d2e298f5534609222a0a4797fe5c35 --pseudonymization-salt-handle=7,i,1607170479282780745,14669990153318235380,4 --trace-process-track-uuid=3190710657057488261
+root       53014  0.0  0.0      0     0 ?        I    13:15   0:00 [kworker/11:3-events]
+root       53017  0.0  0.0      0     0 ?        I    13:15   0:00 [kworker/2:0-mm_percpu_wq]
+YOUSIF     53023  0.0  0.0 232236  3908 pts/2    S+   13:15   0:00 bash -x 4.4_System_information_report.sh
+YOUSIF     53024  0.0  0.0 235152  5140 pts/2    R+   13:15   0:00 ps aux
